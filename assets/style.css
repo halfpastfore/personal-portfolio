@@ -158,3 +158,6 @@ footer.site a{color:var(--ink-2)}
 }
 footer.site nav a{padding:0;color:var(--ink-2);background:none;font-size:.9rem}
 footer.site nav a:hover{background:none;color:var(--ink)}
+.acts li.planned{background:transparent;border-style:dashed}
+.acts li.planned .date{color:#4338ca;font-weight:600}
+.acts li.planned .pill{background:#f1f5f9;color:var(--muted)}
